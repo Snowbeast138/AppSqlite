@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_parques"
+            android:title="Parques" />
+        <item
+            android:id="@+id/nav_listado_parques"
+            android:title="Listado de Parques" />
+        <item
+            android:id="@+id/nav_guardabosques"
+            android:title="Guardabosques" />
+        <item
+            android:id="@+id/nav_listado_guardabosques"
+            android:title="Listado de Guardabosques" />
+    </group>
+
+    <item android:title="Cuenta">
+        <menu>
+            <item
+                android:id="@+id/nav_cerrar_sesion"
+                android:title="Cerrar sesión" />
+        </menu>
+    </item>
+</menu>

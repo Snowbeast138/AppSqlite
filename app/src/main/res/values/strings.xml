@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AppSqlite</string>
+    <string name="title_activity_menu">MenuActivity</string>
+    <string name="abrir_menu">Abrir menú</string>
+    <string name="cerrar_menu">Cerrar menú</string>
+    <string name="title_activity_guardabosques">GuardabosquesActivity</string>
+    <string name="title_activity_listado_parques">ListadoParquesActivity</string>
+    <string name="title_activity_listado_guardabosques">ListadoGuardabosquesActivity</string>
+    <string name="title_activity_parques">ParquesActivity</string>
+    <string name="title_activity_registro">RegistroActivity</string>
+</resources>
